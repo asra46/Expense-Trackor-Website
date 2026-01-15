@@ -11,9 +11,6 @@ A responsive expense tracker web app built with React.
 
 ## Tech Stack
 - React
-
 - Recharts
 - CSS
 
-## Live Demo
-(coming soon)
